@@ -18,7 +18,7 @@ CONTENTS
    12. To be: Ser vs Estar
    13. Dates - Fechas
    14. Time
-   15. The alphabets - El alfabeto
+   15. The alphabet - El alfabeto
 
 
 ==============================================================================
@@ -41,14 +41,14 @@ CONTENTS
    My name is                              Mi nombre es
    What is your name?                      Como te llamas?
    What is your name?                      Cual es tu nombre?
-   Iam from [place]                        Soy de [place]
+   I am from [place]                       Soy de [place]
    Nice to meet you                        Mucho gusto
    Nice to meet you                        Encantado/a
 
  How are you?
  ------------
    How are you?                            Como estas?
-   Whats up?                               Que tal?
+   What's up?                              Que tal?
    I am [very] well.                       Estoy [muy] bien
    And you? / And yourself?                y tu?
 
@@ -71,7 +71,7 @@ CONTENTS
 
    Please                                  Por favor
    Thank you [very much]                   [Muchas] gracias
-   You're welcome (Its nothing)            De nada
+   You're welcome (It's nothing)           De nada
    I'm sorry (solid sorry)                 Lo siento
    Excuse me (get somebody's attention)    Disculpe
    Excuse me / I'm sorry                   Perdon
@@ -87,7 +87,7 @@ CONTENTS
    Beer                                    Cerveza
 
    Can you bring me...?                    Me pone...?   un cafe, un agua, una cerveza
-   Take (verb)                             Tomer
+   Take (verb)                             Tomar
    I'll take a beer                        Tomo una cerveza
 
 
@@ -108,7 +108,7 @@ CONTENTS
  4. NUMBERS - NUMEROS
 ==============================================================================
 
-   0  zero          10  diez            20  veinte
+   0  cero          10  diez            20  veinte
    1  uno           11  once            21  veintiuno...
    2  dos           12  doce            30  treinta
    3  tres          13  trece           40  cuarenta
@@ -121,8 +121,8 @@ CONTENTS
 
  101, 102...    ciento uno, ciento dos.....
 
-   200  Docientos             600  Seisientos
-   300  Trecientos            700  Setecientos
+   200  Doscientos            600  Seiscientos
+   300  Trescientos           700  Setecientos
    400  Cuatrocientos         800  Ochocientos
    500  Quinientos            900  Novecientos
                              1000  Mil
@@ -133,8 +133,8 @@ CONTENTS
 ==============================================================================
 
    Blue                                    Azul
-   Red      (Masciline/Feminine)           Rojo/a
-   Yellow   (Masciline/Feminine)           Amarillo/a
+   Red      (Masculine/Feminine)           Rojo/a
+   Yellow   (Masculine/Feminine)           Amarillo/a
    Green                                   Verde
    Brown                                   Marron
    Purple   (Masculine/Feminine)           Morado/a
@@ -158,10 +158,10 @@ CONTENTS
    feminine                                La
    a  (Un - masculine, una - feminine)     Un/una
 
-   Definitive Masculine plural             Los
-   Definitive Feminine plural              Las
-   Indefinitive Masculine plural           Unos
-   Indefinitive Feminine plural            Unas
+   Definite Masculine plural               Los
+   Definite Feminine plural                Las
+   Indefinite Masculine plural             Unos
+   Indefinite Feminine plural              Unas
 
  Examples
  --------
@@ -174,7 +174,7 @@ CONTENTS
    book                                    El libro
    mirror                                  El espejo
    pen                                     El boligrafo
-   sofa                                    El sofa`
+   sofa                                    El sofa
    paper                                   El papel
 
 
@@ -286,12 +286,12 @@ CONTENTS
 
  Likes & dislikes
  ----------------
-   I (dont) like. [n] for plural           (No) me gusta[n]
-   I (dont) love. [n] for plural           (No) me encanta[n]
+   I (don't) like. [n] for plural          (No) me gusta[n]
+   I (don't) love. [n] for plural          (No) me encanta[n]
      (for things and activities, not people)
 
    I like to walk                          Me gusta caminar
-   I dont like to run                      No me gusta correr
+   I don't like to run                     No me gusta correr
    I love to swim                          Me encanta nadar
    I like the tigers                       Me gustan los tigres
 
@@ -356,26 +356,26 @@ CONTENTS
  SER - Time, date, day, Origin, Religion, Politics, Material, Relationships,
        Physical characteristics, Who people are
  Eg:
-   It is 3'o clock.                        Son las tres
-   Its June 7th                            Es el 10 de junio
-   Its monday                              Es lunes
+   It is 3 o'clock.                        Son las tres
+   It's June 10th                          Es el 10 de junio
+   It's Monday                             Es lunes
    I'm from                                Soy de
    Where are you from?                     De donde eres?
-   She is from etc....                     Ellas es de
+   She is from etc....                     Ella es de
    He is Jewish                            El es judio
    You are Christian                       Eres cristiano
    The shirt is (of) cotton                La camisa es de algodon
    She is my mother                        Ella es mi madre
-   He is my brothers friend                El es el amigo de mi hermano
+   He is my brother's friend               El es el amigo de mi hermano
    He is tall                              El es alto
-   Iam shy                                 Soy timida
+   I am shy                                Soy timida
 
  ESTAR - Location, Condition, Progressive tense
  Eg:
    Madrid is in Spain                      Madrid esta en Espana
-   Iam at the store                        Estoy en la tienda
-   Iam happy                               Estoy feliz
-   Iam walking                             Estoy caminando
+   I am at the store                       Estoy en la tienda
+   I am happy                              Estoy feliz
+   I am walking                            Estoy caminando
 
 
 ==============================================================================
@@ -384,7 +384,7 @@ CONTENTS
 
    Week                                    La semana
    Month/Months                            El Mes / Los meses
-   Year                                    El an~o   (ano - anus)
+   Year                                    El año   (careful: ano without the ~ means anus!)
 
  Days of the week
  ----------------
@@ -393,7 +393,7 @@ CONTENTS
    Wednesday                               Miercoles
    Thursday                                Jueves
    Friday                                  Viernes
-   Saturday                                Sobado
+   Saturday                                Sabado
    Sunday                                  Domingo
 
  Months
@@ -405,7 +405,7 @@ CONTENTS
    May                                     Mayo
    June                                    Junio
    July                                    Julio
-   August                                  Augusto
+   August                                  Agosto
    September                               Septiembre
    October                                 Octubre
    November                                Noviembre
@@ -418,16 +418,16 @@ CONTENTS
 
    What time is it?                        Que hora es?
 
-   It is 1'o clock.                        Es la una
-   It is 3'o clock.                        Son las tres
+   It is 1 o'clock.                        Es la una
+   It is 3 o'clock.                        Son las tres
 
-   It is quarter past 8.                   Son las ocho y quarto
+   It is quarter past 8.                   Son las ocho y cuarto
    It is half past 5.                      Son las cinco y media
    It is 7 minus 20 => 6:40                Son las siete menos veinte
 
 
 ==============================================================================
- 15. THE ALPHABETS - EL ALFABETO
+ 15. THE ALPHABET - EL ALFABETO
 ==============================================================================
 
    (empty)
