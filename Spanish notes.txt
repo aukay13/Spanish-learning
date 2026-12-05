@@ -1,106 +1,111 @@
 ==============================================================================
                               SPANISH NOTES
+            (English on the left - cover the right side to quiz yourself)
 ==============================================================================
 
 CONTENTS
-   1.  Saludos - Greetings & Introductions
-   2.  Modales - Manners
-   3.  Preguntas - Questions
-   4.  Numeros - Numbers
-   5.  Colores - Colours
+   1.  Greetings & Introductions - Saludos
+   2.  Manners - Modales
+   3.  Questions - Preguntas
+   4.  Numbers - Numeros
+   5.  Colours - Colores
    6.  Nouns & Articles
-   7.  La Comida - Food
-   8.  Los cubiertos - Cutlery
-   9.  Los animales - Animals
-   10. Ejercicio - Exercise
+   7.  Food - La Comida
+   8.  Cutlery - Los cubiertos
+   9.  Animals - Los animales
+   10. Exercise - Ejercicio
    11. Verbs & Conjugation
-   12. Ser vs Estar (to be)
-   13. Fechas - Dates
+   12. To be: Ser vs Estar
+   13. Dates - Fechas
    14. Time
-   15. El alfabeto - The alphabets
+   15. The alphabets - El alfabeto
 
 
 ==============================================================================
- 1. SALUDOS - GREETINGS & INTRODUCTIONS
+ 1. GREETINGS & INTRODUCTIONS - SALUDOS
 ==============================================================================
 
  Greetings
  ---------
-   Hola                          Hello
-   Buenos dias                   Good morning
-   Buenas tardes                 Good afternoon
-   Buenas noches                 Good evening / Good night
-   Adios                         Goodbye
-   Hasta luego                   See you later
+   Hello                                   Hola
+   Good morning                            Buenos dias
+   Good afternoon                          Buenas tardes
+   Good evening / Good night               Buenas noches
+   Goodbye                                 Adios
+   See you later                           Hasta luego
 
  Introducing yourself
  --------------------
-   Soy Lucia / Me llamo Lucia    I am Lucia / I call myself Lucia (My name is Lucia)
-   Mi nombre es                  My name is
-   Como te llamas?               What is your name?
-   Cual es tu nombre?            What is your name?
-   Soy de [place]                Iam from [place]
-   Mucho gusto                   Nice to meet you
-   Encantado/a                   Nice to meet you
+   I am Lucia / I call myself Lucia        Soy Lucia / Me llamo Lucia
+     (My name is Lucia)
+   My name is                              Mi nombre es
+   What is your name?                      Como te llamas?
+   What is your name?                      Cual es tu nombre?
+   Iam from [place]                        Soy de [place]
+   Nice to meet you                        Mucho gusto
+   Nice to meet you                        Encantado/a
 
  How are you?
  ------------
-   Como estas?                   How are you?
-   Que tal?                      Whats up?
-   Estoy [muy] bien              I am [very] well.
-   y tu?                         And you? / And yourself?
+   How are you?                            Como estas?
+   Whats up?                               Que tal?
+   I am [very] well.                       Estoy [muy] bien
+   And you? / And yourself?                y tu?
 
  Languages
  ---------
-   Habla ingles? (formal)        Do you speak English?
-   Hablas ingles? (informal)     Do you speak English?
-   Si, hablo ingles.  Si, hablo un poco. No hablo ingles
+   Do you speak English? (formal)          Habla ingles?
+   Do you speak English? (informal)        Hablas ingles?
+   Yes, I speak English.                   Si, hablo ingles.
+   Yes, I speak a little.                  Si, hablo un poco.
+   I don't speak English.                  No hablo ingles
 
  Useful phrases
  --------------
-   Si, claro                     Yes, of course
+   Yes, of course                          Si, claro
 
 
 ==============================================================================
- 2. MODALES - MANNERS
+ 2. MANNERS - MODALES
 ==============================================================================
 
-   Por favor                     Please
-   [Muchas] gracias              Thank you [very much]
-   De nada                       You're welcome (Its nothing)
-   Lo siento                     I'm sorry (solid sorry)
-   Disculpe                      Excuse me (get somebody's attention)
-   Perdon                        Excuse me / I'm sorry (in light situations)
-   Con permiso                   Pardon / Excuse me - With permission
-                                 (use while interrupting someone)
-   Felicidades                   Congratulations
+   Please                                  Por favor
+   Thank you [very much]                   [Muchas] gracias
+   You're welcome (Its nothing)            De nada
+   I'm sorry (solid sorry)                 Lo siento
+   Excuse me (get somebody's attention)    Disculpe
+   Excuse me / I'm sorry                   Perdon
+     (in light situations)
+   Pardon / Excuse me - With permission    Con permiso
+     (use while interrupting someone)
+   Congratulations                         Felicidades
 
  Ordering drinks
  ---------------
-   Cafe                          coffee
-   Agua                          water
-   Cerveza                       Beer
+   coffee                                  Cafe
+   water                                   Agua
+   Beer                                    Cerveza
 
-   Me pone...?                   Can you bring me...?   un cafe, un agua, una cerveza
-   Tomer (verb)                  Take
-   Tomo una cerveza              I'll take a beer
-
-
-==============================================================================
- 3. PREGUNTAS - QUESTIONS
-==============================================================================
-
-   Que                           What
-   Quien                         Who
-   Por que                       Why
-   Donde                         Where
-   Cuanto                        How many/much
-   Cuando                        When
-   Como                          How
+   Can you bring me...?                    Me pone...?   un cafe, un agua, una cerveza
+   Take (verb)                             Tomer
+   I'll take a beer                        Tomo una cerveza
 
 
 ==============================================================================
- 4. NUMEROS - NUMBERS
+ 3. QUESTIONS - PREGUNTAS
+==============================================================================
+
+   What                                    Que
+   Who                                     Quien
+   Why                                     Por que
+   Where                                   Donde
+   How many/much                           Cuanto
+   When                                    Cuando
+   How                                     Como
+
+
+==============================================================================
+ 4. NUMBERS - NUMEROS
 ==============================================================================
 
    0  zero          10  diez            20  veinte
@@ -114,7 +119,7 @@ CONTENTS
    8  ocho          18  dieciocho       90  noventa
    9  nueve         19  diecinueve     100  cien
 
-   ciento uno, ciento dos.....
+ 101, 102...    ciento uno, ciento dos.....
 
    200  Docientos             600  Seisientos
    300  Trecientos            700  Setecientos
@@ -124,20 +129,20 @@ CONTENTS
 
 
 ==============================================================================
- 5. COLORES - COLOURS
+ 5. COLOURS - COLORES
 ==============================================================================
 
-   Azul                          Blue
-   Rojo/a                        Red      (Masciline/Feminine)
-   Amarillo/a                    Yellow   (Masciline/Feminine)
-   Verde                         Green
-   Marron                        Brown
-   Morado/a                      Purple   (Masculine/Feminine)
-   Rosa/Rosado                   Pink     (Feminine/Masculine)
-   Negro/a                       Black    (Masculine/Feminine)
-   Blanco/a                      White    (Masculine/Feminine)
-   Gris                          Grey
-   Naranja                       Orange
+   Blue                                    Azul
+   Red      (Masciline/Feminine)           Rojo/a
+   Yellow   (Masciline/Feminine)           Amarillo/a
+   Green                                   Verde
+   Brown                                   Marron
+   Purple   (Masculine/Feminine)           Morado/a
+   Pink     (Feminine/Masculine)           Rosa/Rosado
+   Black    (Masculine/Feminine)           Negro/a
+   White    (Masculine/Feminine)           Blanco/a
+   Grey                                    Gris
+   Orange                                  Naranja
 
 
 ==============================================================================
@@ -149,146 +154,146 @@ CONTENTS
 
  Articles
  --------
-   El        masculine
-   La        feminine
-   Un/una    a  (Un - masculine and una - feminine)
+   masculine                               El
+   feminine                                La
+   a  (Un - masculine, una - feminine)     Un/una
 
-   Los       Definitive Masculine plural
-   Las       Definitive Feminine plural
-   Unos      Indefinitive Masculine plural
-   Unas      Indefinitive Feminine plural
+   Definitive Masculine plural             Los
+   Definitive Feminine plural              Las
+   Indefinitive Masculine plural           Unos
+   Indefinitive Feminine plural            Unas
 
  Examples
  --------
-   La mesa                       table
-   La silla                      chair
-   La bolsa                      bag
-   La mochila                    backpack
-   La cama                       bed
-   La puerta                     door
-   El libro                      book
-   El espejo                     mirror
-   El boligrafo                  pen
-   El sofa`                      sofa
-   El papel                      paper
+   table                                   La mesa
+   chair                                   La silla
+   bag                                     La bolsa
+   backpack                                La mochila
+   bed                                     La cama
+   door                                    La puerta
+   book                                    El libro
+   mirror                                  El espejo
+   pen                                     El boligrafo
+   sofa                                    El sofa`
+   paper                                   El papel
 
 
 ==============================================================================
- 7. LA COMIDA - FOOD
+ 7. FOOD - LA COMIDA
 ==============================================================================
 
  Meat, fish & staples
  --------------------
-   El pan                        Bread
-   El arroz                      Rice
-   El huevo                      Egg
-   La carne                      Meat
-   El cerdo                      Pork (also Pig)
-   El pollo                      Chicken
-   La carne de vaca/res          Beef  (Spain/Latin america)
-   El pescado                    Fish
+   Bread                                   El pan
+   Rice                                    El arroz
+   Egg                                     El huevo
+   Meat                                    La carne
+   Pork (also Pig)                         El cerdo
+   Chicken                                 El pollo
+   Beef  (Spain/Latin america)             La carne de vaca/res
+   Fish                                    El pescado
 
- Las verduras - Vegetables
+ Vegetables - Las verduras
  -------------------------
-   La lechuga                    Lettuce
-   La cebolla                    Onion
-   El ajo                        Garlic
-   El pimiento                   Pepper
-   La zanahoria                  Carrot
-   El tomate                     Tomato
+   Lettuce                                 La lechuga
+   Onion                                   La cebolla
+   Garlic                                  El ajo
+   Pepper                                  El pimiento
+   Carrot                                  La zanahoria
+   Tomato                                  El tomate
 
- Las frutas - Fruits
+ Fruits - Las frutas
  -------------------
-   La Manzana                    Apple
-   El platano                    Banana
-   La pina                       pineapple
-   La fresa                      Strawberry
-   La uva                        Grape
+   Apple                                   La Manzana
+   Banana                                  El platano
+   pineapple                               La pina
+   Strawberry                              La fresa
+   Grape                                   La uva
 
- La bebida - Drink
+ Drink - La bebida
  -----------------
-   La leche                      Milk
-   El te                         Tea
-   Azucar                        Sugar
-   Miel                          Honey
+   Milk                                    La leche
+   Tea                                     El te
+   Sugar                                   Azucar
+   Honey                                   Miel
 
  Making sentences
  ----------------
-   Quiero                        I want
-   con                           with
+   I want                                  Quiero
+   with                                    con
 
-   Quiero arroz con pollo y pimiento     I want rice with chicken and pepper
-   Quiero una manzana y leche con miel   I want an apple and milk with honey
-
-
-==============================================================================
- 8. LOS CUBIERTOS - CUTLERY
-==============================================================================
-
-   El tenedor                    Fork
-   El cuchillo                   Knife
-   La cuchara                    Spoon
-   El plato                      Plate/dish
-   El bol                        Bowl
+   I want rice with chicken and pepper     Quiero arroz con pollo y pimiento
+   I want an apple and milk with honey     Quiero una manzana y leche con miel
 
 
 ==============================================================================
- 9. LOS ANIMALES - ANIMALS
+ 8. CUTLERY - LOS CUBIERTOS
 ==============================================================================
 
-   El gato                       Cat
-   El perro                      Dog
-   El pajaro                     Bird
-   El elefante                   Elephant
-   El leon                       Lion
-   El oso                        Bear
-   El caballo                    Horse
-   El tigre                      Tiger
-   El toro                       Bull
-   La tortuga                    Turtle
-   La vaca                       Cow
-   La oveja                      Sheep
-   El pato                       Duck
+   Fork                                    El tenedor
+   Knife                                   El cuchillo
+   Spoon                                   La cuchara
+   Plate/dish                              El plato
+   Bowl                                    El bol
+
+
+==============================================================================
+ 9. ANIMALS - LOS ANIMALES
+==============================================================================
+
+   Cat                                     El gato
+   Dog                                     El perro
+   Bird                                    El pajaro
+   Elephant                                El elefante
+   Lion                                    El leon
+   Bear                                    El oso
+   Horse                                   El caballo
+   Tiger                                   El tigre
+   Bull                                    El toro
+   Turtle                                  La tortuga
+   Cow                                     La vaca
+   Sheep                                   La oveja
+   Duck                                    El pato
 
  Movement & description
  ----------------------
-   Caminar                       To walk
-   Correr                        To run
-   Saltar                        To jump
+   To walk                                 Caminar
+   To run                                  Correr
+   To jump                                 Saltar
 
-   Rapido                        Fast
-   Despacio                      Slow
-   Alto/a                        high (also tall)
+   Fast                                    Rapido
+   Slow                                    Despacio
+   high (also tall)                        Alto/a
 
-   La tortuga camina despacio    The turtle walks slowly
-   El perro corre rapido         The dog runs fast
-   El tigre salta                The tiger jumps
+   The turtle walks slowly                 La tortuga camina despacio
+   The dog runs fast                       El perro corre rapido
+   The tiger jumps                         El tigre salta
 
 
 ==============================================================================
- 10. EJERCICIO - EXERCISE
+ 10. EXERCISE - EJERCICIO
 ==============================================================================
 
-   Caminar                       To walk
-   Correr                        To run
-   Saltar                        To jump
-   Hacer ejercicio               To exercise (to do exercise)
-   Nadar                         To swim
-   Bailar                        To dance
-   Montar en bicicleta           To ride a bike
-   Jugar                         To play
-   Sudar                         To sweat
+   To walk                                 Caminar
+   To run                                  Correr
+   To jump                                 Saltar
+   To exercise (to do exercise)            Hacer ejercicio
+   To swim                                 Nadar
+   To dance                                Bailar
+   To ride a bike                          Montar en bicicleta
+   To play                                 Jugar
+   To sweat                                Sudar
 
  Likes & dislikes
  ----------------
-   (No) me gusta[n]              I (dont) like. [n] for plural
-   (No) me encanta[n]            I (dont) love (for things and activities,
-                                 not people). [n] for plural
+   I (dont) like. [n] for plural           (No) me gusta[n]
+   I (dont) love. [n] for plural           (No) me encanta[n]
+     (for things and activities, not people)
 
-   Me gusta caminar              I like to walk
-   No me gusta correr            I dont like to run
-   Me encanta nadar              I love to swim
-   Me gustan los tigres          I like the tigers
+   I like to walk                          Me gusta caminar
+   I dont like to run                      No me gusta correr
+   I love to swim                          Me encanta nadar
+   I like the tigers                       Me gustan los tigres
 
 
 ==============================================================================
@@ -302,99 +307,127 @@ CONTENTS
 
  Regular verbs
  -------------
-   Hablar            To speak (regular)
-   Comer             To eat (regular)
-   Necesitar         Need (regular)
+   To speak                                Hablar (regular)
+   To eat                                  Comer (regular)
+   Need                                    Necesitar (regular)
 
  Irregular in Yo only
  --------------------
-   Estar             To be (irregular only in Yo - Estoy)
-   Conocer           To know (familiar with it) - Yo conozco and then regular in rest
-   Poner             To put - Yo pongo and regular in rest
-   Hacer             To do / to make - hago and then regular in other forms
-   Dar               To give (Irregular in Yo) - Yo doy, das, da, damos, dais, dan
+   To be                                   Estar  (irregular only in Yo - Estoy)
+   To know (familiar with it)              Conocer  - Yo conozco and then regular in rest
+   To put                                  Poner  - Yo pongo and regular in rest
+   To do / to make                         Hacer  - hago and then regular in other forms
+   To give                                 Dar  (Irregular in Yo) - Yo doy, das, da, damos, dais, dan
 
  Irregular verbs (full conjugation)
  ----------------------------------
-                  Yo       Tu        El       Nosotros   Vosotros   Ellos
-   Ser            Soy      Eres      Es       Somos      Sois       Son
-     To be (irregular in all forms)
-   Tener          tengo    tienes    tiene    tenemos    Teneis     tienen
-     To have (irregular)
-   Poder          puedo    puedes    puede    podemos    podeis     pueden
-     To be able to (can) (irregular in all forms)
-   Ir             voy      vas       va       vamos      vais       van
-     To go (irregular in all forms)
-   Ver            veo      ves       ve       vemos      veis       ven
-     To see (irregular)
-   Saber          se       sabes     sabe     sabemos    sabeis     saben
-     To know (something concrete like a fact)
-   Decir          digo     dices     dice     decimos    decis      dicen
-     To say
-   Querer         quiero   quieres   quiere   queremos   quereis    quieren
-     To want
-   Jugar          juego    juegas    juega    jugamos    jugais     juegan
-     To play
+   To be (irregular in all forms)                    Ser
+       Yo Soy, Tu Eres, El Es, Nosotros Somos, Vosotros Sois, Ellos Son
+
+   To have (irregular)                               Tener
+       Yo tengo, Tu tienes, El tiene, Nosotros tenemos, Vosotros Teneis, Ellos tienen
+
+   To be able to (can) (irregular in all forms)      Poder
+       Yo puedo, Tu puedes, El puede, Nosotros podemos, Vosotros podeis, Ellos pueden
+
+   To go (irregular in all forms)                    Ir
+       Yo voy, Tu vas, El va, Nosotros vamos, Vosotros vais, Ellos van
+
+   To see (irregular)                                Ver
+       Yo veo, Tu ves, El ve, Nosotros vemos, Vosotros veis, Ellos ven
+
+   To know (something concrete like a fact)          Saber
+       Yo se, Tu sabes, El sabe, Nosotros sabemos, Vosotros sabeis, Ellos saben
+
+   To say                                            Decir
+       Yo digo, Tu dices, El dice, Nosotros decimos, Vosotros decis, Ellos dicen
+
+   To want                                           Querer
+       Yo quiero, Tu quieres, El quiere, Nosotros queremos, Vosotros quereis, Ellos quieren
+
+   To play                                           Jugar
+       juego, juegas, juega, jugamos, jugais, juegan
 
 
 ==============================================================================
- 12. SER vs ESTAR (TO BE)
+ 12. TO BE: SER vs ESTAR
 ==============================================================================
 
  SER - Time, date, day, Origin, Religion, Politics, Material, Relationships,
        Physical characteristics, Who people are
  Eg:
-   - Son las tres - It is 3'o clock.
-   - Es el 10 de junio - Its June 7th
-   - Es lunes - Its monday
-   - Soy de - I'm from, De donde eres? - Where are you from?, Ellas es de = She is from etc....
-   - El es judio - He is Jewish, Eres cristiano = You are Christian
-   - La camisa es de algodon =  The shirt is (of) cotton
-   - Ella es mi madre - She is my mother, El es el amigo de mi hermano - He is my brothers friend
-   - El es alto -  He is tall
-   - Soy timida - Iam shy
+   It is 3'o clock.                        Son las tres
+   Its June 7th                            Es el 10 de junio
+   Its monday                              Es lunes
+   I'm from                                Soy de
+   Where are you from?                     De donde eres?
+   She is from etc....                     Ellas es de
+   He is Jewish                            El es judio
+   You are Christian                       Eres cristiano
+   The shirt is (of) cotton                La camisa es de algodon
+   She is my mother                        Ella es mi madre
+   He is my brothers friend                El es el amigo de mi hermano
+   He is tall                              El es alto
+   Iam shy                                 Soy timida
 
  ESTAR - Location, Condition, Progressive tense
  Eg:
-   - Madrid esta en Espana - Madrid is in Spain, Estoy en la tienda - Iam at the store
-   - Estoy feliz - Iam happy
-   - Estoy caminando - Iam walking
+   Madrid is in Spain                      Madrid esta en Espana
+   Iam at the store                        Estoy en la tienda
+   Iam happy                               Estoy feliz
+   Iam walking                             Estoy caminando
 
 
 ==============================================================================
- 13. FECHAS - DATES
+ 13. DATES - FECHAS
 ==============================================================================
 
-   La semana                     Week
-   El Mes / Los meses            Month/Months
-   El an~o                       Year (ano - anus)
+   Week                                    La semana
+   Month/Months                            El Mes / Los meses
+   Year                                    El an~o   (ano - anus)
 
- Days of the week (From Monday)
- ------------------------------
-   Lunes, Martes, Miercoles, Jueves, Viernes, Sobado, Domingo
+ Days of the week
+ ----------------
+   Monday                                  Lunes
+   Tuesday                                 Martes
+   Wednesday                               Miercoles
+   Thursday                                Jueves
+   Friday                                  Viernes
+   Saturday                                Sobado
+   Sunday                                  Domingo
 
  Months
  ------
-   Enero - January, Febrero, Marzo, Abril, Mayo, Junio,
-   Julio, Augusto, Septiembre, Octubre, Noviembre, Diciembre
+   January                                 Enero
+   February                                Febrero
+   March                                   Marzo
+   April                                   Abril
+   May                                     Mayo
+   June                                    Junio
+   July                                    Julio
+   August                                  Augusto
+   September                               Septiembre
+   October                                 Octubre
+   November                                Noviembre
+   December                                Diciembre
 
 
 ==============================================================================
  14. TIME
 ==============================================================================
 
-   Que hora es?                  What time is it?
+   What time is it?                        Que hora es?
 
-   Es la una                     It is 1'o clock.
-   Son las tres                  It is 3'o clock.
+   It is 1'o clock.                        Es la una
+   It is 3'o clock.                        Son las tres
 
-   Son las ocho y quarto         It is quarter past 8.
-   Son las cinco y media         It is half past 5.
-   Son las siete menos veinte    It is 7 minus 20 => 6:40
+   It is quarter past 8.                   Son las ocho y quarto
+   It is half past 5.                      Son las cinco y media
+   It is 7 minus 20 => 6:40                Son las siete menos veinte
 
 
 ==============================================================================
- 15. EL ALFABETO - THE ALPHABETS
+ 15. THE ALPHABETS - EL ALFABETO
 ==============================================================================
 
    (empty)
