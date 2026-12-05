@@ -57,7 +57,19 @@ Numeros - Numbers
 
 Numbers:
 
-uno , dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince, dieciseis, diecisiete, dieciocho, diecinueve, veinte, veintiuno..., treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa, cien
+zero, uno , dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince, dieciseis, diecisiete, dieciocho, diecinueve, veinte, veintiuno..., treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa, cien
+
+ciento uno, ciento dos.....
+
+200 - Docientos
+300 - Trecientos
+400 - Cuatrocientos
+500 - Quinientos
+600 - Seisientos
+700 - Setecientos
+800 - Ochocientos
+900 - Novecientos
+1000 - Mil
 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -74,13 +86,13 @@ Verde - Green
 
 Marron - Brown
 
-Morado/a - Purple   (Masciline/Feminine)
+Morado/a - Purple   (Masculine/Feminine)
 
-Rosa/Rosado - Pink (Masciline/Feminine)
+Rosa/Rosado - Pink (Feminine/Masculine)
 
-Negro/a - Black  (Masciline/Feminine)
+Negro/a - Black  (Masculine/Feminine)
 
-Blanco/a - White (Masciline/Feminine)
+Blanco/a - White (Masculine/Feminine)
 
 Gris - Grey
 
@@ -89,7 +101,9 @@ Naranja - Orange
 
 Nouns:
 
-Generally nouns ending with a are feminine and ending with o are masculine. (There are exceptions like agua)
+Generally nouns ending with a are feminine and ending with o are masculine. (There are exceptions like agua, sofa).
+La - feminine
+El = masculine
 
 La mesa (table)
 La silla (chair)
@@ -97,6 +111,12 @@ La bolsa (bag)
 El libro (book)
 El espejo (mirror)
 El boligrafo (pen)
+La mochila - backpack
+La cama - bed
+El sofa` - sofa
+El papel - paper
+La puerta - door
+
 
 Un/una - a  (Un - masculine and una - feminine)
 ------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -118,7 +138,6 @@ El pollo - Chicken
 La carne de vaca/res -  Beef  (Spain/Latin america)
 
 El pescado - Fish
-
 
 Las verduras - Vegetables
 
@@ -164,7 +183,7 @@ Quiero - I want
 con - with
 
 Quiero arroz con pollo y pimiento    - I want rice with chicken and pepper
-Quiero una manzana y leche con miel  - I want an apple with milk and honey
+Quiero una manzana y leche con miel  - I want an apple and milk with honey
 
 
 
@@ -209,6 +228,7 @@ Saltar  - To jump
 
 Rapido   - Fast
 Despacio - Slow
+Alto/a - high (also tall)
 
 La tortuga camina despacio  - The turtle walks slowly
 El perro corre rapido		- The dog runs fast
@@ -228,12 +248,19 @@ To ride a bike - Montar en bicicleta
 To play - jugar
 To sweat - sudar
 
-(No) me gusta - I (dont) like
-(No) me encanta - I (dont) love (for things and activities, not people)
+(No) me gusta[n] - I (dont) like. [n] for plural
+(No) me encanta[n] - I (dont) love (for things and activities, not people). [n] for plural
 
 Me gusta caminar    - I like to walk
 No me gusta correr  - I dont like to run
 Me encanta nadar	- I love to swim
+Me gustan los tigres - I like the tigers
+
+Los - Definitive Masculine plural
+Las - Definitive Feminine plural
+
+Unos - Indefinitive Masculine plural
+Unas - Indefinitive Feminine plural
 
 
 Conjugation
@@ -259,9 +286,88 @@ To have - Tener (irregular) Yo tengo, Tu tienes, El tiene, Nosotros tenemos, Vos
 To be able to (can)  - Poder (irregular in all forms) Yo puedo, Tu puedes, El puede, Nosotros podemos, Vosotros podeis, Ellos pueden
 To go - Ir (irregular in all forms) Yo voy, Tu vas, El va, Nosotros vamos, Vosotros vais, Ellos van
 To see - Ver (irregular) Yo veo, Tu ves, El ve, Nosotros vemos, Vosotros veis, Ellos ven
-To talk/speak - Hablar (regular)
+
+To speak - Hablar (regular)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Other important verbs
+
+To know - Saber (something concrete like a fact) Yo se, Tu sabes, El sabe, Nosotros sabemos, Vosotros sabeis, Ellos saben
+To know - Conocer (familiar with it) Yo conozco and then regular in rest
+To put - Poner - Yo pongo and regular in rest
+To say - Decir - Yo digo, Tu dices, El dice, Nosotros decimos, Vosotros decis, Ellos dicen
+To give - Dar (Irregular in Yo) Yo doy, das da, damos, dais, dan
+To want - Querer - Yo quiero, Tu quieres, El quiere, Nosotros queremos, Vosotros quereis, Ellos quieren
+To eat - Comer (regular)
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Iam from [place] - Soy de [place]
+My name is - Mi nombre es
+What is your name? - Cual es tu nombre?
+Nice to meet you - Encantado/a
+Whats up? -  Que tal?
+Take - Tomer (verb)  Tomo una cerveza - I'll take a beer
+Yes, of course - Si, claro
+
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Cutlery - Los cubiertos
+
+Fork - El tenedor
+Knife - El cuchillo
+Spoon - La cuchara
+Plate/dish - El plato
+Bowl - El bol
+
+Need - Necesitar (regular)
+jugar - juego, juegas, juega, jugamos, jugais, juegan
+Hacer - to do/ to make - hago and then regular in other forms
+
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Dates - Fechas
+
+La semana - Week
+
+
+Days of the week: (From Monday)
+Lunes, Martes, Miercoles, Jueves, Viernes, Sobado, Domingo
+
+El Mes / Los meses - Month/Months
+
+Enero - January, Febrero, Marzo, Abril, Mayo, Junio, Julio, Augusto, Septiembre, Octubre, Noviembre, Diciembre
+
+El an~o - Year (ano - anus)
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Time
+
+What time is it? - Que hora es? 
+
+Es la una - It is 1'o clock.
+Son las tres - It is 3'o clock.
+
+Son las ocho y quarto - It is quarter past 8.
+Son las cinco y media -  It is half past 5.
+Son las siete menos veinte - It is 7 minus 20 => 6:40
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 
 
@@ -273,9 +379,6 @@ Hablas ingles? (informal) ==> Do you speak English?
 Si, hablo ingles.  Si, hablo un poco. No hablo ingles
 
 
-
-Days of the week: (From Monday)
-Lunes, Martes, Miercoles, Jueves, Viernes, Sobado, Domingo
 
 
 
